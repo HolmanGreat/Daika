@@ -238,7 +238,7 @@ def main():
 
     # Update countdown timer every second
     if seconds_remaining > 0:
-        st.experimental_rerun()
+        st.rerun()
 
 
 if __name__ == "__main__":
